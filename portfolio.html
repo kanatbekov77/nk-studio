@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфолио — NK Studio</title>
+<meta name="description" content="Проекты NK Studio: система бронирования компьютерного клуба с 3D-залом, AI-ассистент для университета, CRM для спортивного клуба, мобильные приложения.">
+<meta property="og:image" content="img/gaming-desktop.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%2305080f'%3ENK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a href="index.html" class="logo"><i>NK</i>NK Studio</a>
+    <div class="links">
+      <a href="index.html#solutions">Решения</a>
+      <a href="index.html#industries">Отрасли</a>
+      <a href="index.html#integrations">Интеграции</a>
+      <a href="index.html#how">Как работаем</a>
+      <a href="portfolio.html" class="active">Портфолио</a>
+    </div>
+    <a href="index.html#lead" class="btn btn-main btn-sm nav-cta">Оставить заявку</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="mnav">
+    <a href="index.html#solutions">Решения</a><a href="index.html#industries">Отрасли</a><a href="index.html#integrations">Интеграции</a><a href="index.html#how">Как работаем</a><a href="portfolio.html">Портфолио</a><a href="index.html#lead">Оставить заявку</a>
+  </div>
+</nav>
+
+<header class="phead">
+  <div class="grid-bg"></div>
+  <div class="orb" style="width:520px;height:520px;background:#fdba74;top:-220px;right:-140px"></div>
+  <div class="wrap" style="position:relative">
+    <div class="kicker rv">Портфолио</div>
+    <h1 class="rv" style="font-size:clamp(38px,5.4vw,64px)">Проекты, которые <span class="grad">работают</span></h1>
+    <p class="sub rv">От 3D-бронирования с оплатой до AI-ассистента на трёх языках. Нажмите на скриншот, чтобы увеличить, или откройте живой сайт.</p>
+  </div>
+</header>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+
+    <article class="project rv">
+      <div class="media"><div class="shot zoom"><img src="img/gaming-desktop.jpg" alt="SpaceFlow Gaming, десктоп"></div></div>
+      <div>
+        <span class="tagpill live"><span class="dot"></span>В продакшене · Бронирование</span>
+        <h3>SpaceFlow Gaming: онлайн-бронирование компьютерного клуба</h3>
+        <p>Гость видит клуб в 3D, выбирает свободный ПК и бронирует его без регистрации. Брони сразу уходят в систему управления клубом GIZMO, сотрудники работают в своей панели.</p>
+        <ul class="feat">
+          <li>Интерактивный 3D-зал на 39 ПК: зоны Standard, VIP, Bootcamp и Squad, занятость в реальном времени</li>
+          <li>Интеграция с GIZMO: тарифы, пакеты, сессии, брони и депозиты</li>
+          <li>Оплата Kaspi и картой, уведомления сотрудникам в Telegram</li>
+          <li>Панель администратора: роли, запуск ПК, отчёты</li>
+          <li>Платформа для подключения нескольких клубов по подписке</li>
+        </ul>
+        <div class="stack-line"><span>React 19</span><span>TypeScript</span><span>Three.js</span><span>Node.js</span><span>SQLite</span><span>Docker</span><span>Railway</span></div>
+        <a class="btn btn-main" href="https://booking.liveassist.tech" target="_blank" rel="noopener">Открыть сайт ↗</a>
+      </div>
+    </article>
+
+    <article class="project rev rv">
+      <div class="media"><div class="shot zoom"><img src="img/hub.jpg" alt="SDU Knowledge Hub"></div></div>
+      <div>
+        <span class="tagpill ai"><span class="dot" style="background:#f59e0b"></span>Работает онлайн · AI</span>
+        <h3>SDU Knowledge Hub: AI-ассистент для университета</h3>
+        <p>Студенты и сотрудники задают вопросы о правилах университета обычным языком и получают ответ, построенный только по официальным документам, со ссылкой на источник.</p>
+        <ul class="feat">
+          <li>Поиск по смыслу и ответы на основе документов (RAG)</li>
+          <li>Три языка: русский, казахский, английский, голосовой ввод</li>
+          <li>Вход через Google-аккаунт университета, история вопросов, FAQ</li>
+          <li>Админ-панель для загрузки документов и защита от перегрузки</li>
+        </ul>
+        <div class="stack-line"><span>Python</span><span>FastAPI</span><span>LLM: Gemini / Claude</span><span>SQLite</span><span>Google OAuth</span><span>Render</span></div>
+        <a class="btn btn-main" href="https://sdu-knowledge-hub.onrender.com" target="_blank" rel="noopener">Открыть сайт ↗</a>
+      </div>
+    </article>
+
+    <article class="project rv">
+      <div class="media"><div class="shot zoom"><img src="img/crm.jpg" alt="SpaceFlow CRM"></div></div>
+      <div>
+        <span class="tagpill mvp">MVP · CRM</span>
+        <h3>SpaceFlow CRM: бронирование и учёт для спортивного клуба</h3>
+        <p>Система для клуба настольного тенниса: гости бронируют столы на 3D-карте, ресепшен ведёт брони и календарь, владелец видит аналитику.</p>
+        <ul class="feat">
+          <li>3D и 2D-карта зала со статусами столов и ценами</li>
+          <li>Рабочее место ресепшена и календарь броней</li>
+          <li>Аналитика владельца, синхронизация между устройствами в реальном времени</li>
+        </ul>
+        <div class="stack-line"><span>React</span><span>Three.js</span><span>Node.js</span><span>SQLite</span><span>SSE</span></div>
+      </div>
+    </article>
+
+    <article class="project rev rv">
+      <div class="media"><div class="shot zoom"><img src="img/habit.jpg" alt="Habit Tracker"></div></div>
+      <div>
+        <span class="tagpill ux">UX/UI · PWA</span>
+        <h3>Habit Tracker: мобильное приложение для привычек</h3>
+        <p>От дизайна до кода: привычки, календарь, статистика, дневник и профиль. Продуманы все состояния экранов, включая пустой экран, загрузку и ошибку.</p>
+        <ul class="feat">
+          <li>Дизайн-система и 10 экранов в Figma</li>
+          <li>PWA: ставится на телефон как приложение</li>
+          <li>Облачная база и вход по email через Supabase</li>
+        </ul>
+        <div class="stack-line"><span>Figma</span><span>React</span><span>TypeScript</span><span>Supabase</span><span>PWA</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="kicker">Команда</div>
+      <h2>Кто делает проекты</h2>
+      <p class="sub">Full-stack разработчик, студент 3 курса Университета СДУ. Веду проект целиком, поэтому вам не нужно координировать нескольких подрядчиков.</p>
+    </div>
+    <div class="steps" style="counter-reset:none">
+      <div class="g rv" style="flex-direction:column"><b>UX/UI дизайн</b><span>Прототипы, макеты и дизайн-системы в Figma</span></div>
+      <div class="g rv" style="flex-direction:column"><b>Frontend</b><span>Адаптивные интерфейсы, 3D, анимации</span></div>
+      <div class="g rv" style="flex-direction:column"><b>Backend</b><span>Серверная логика, базы данных, API</span></div>
+      <div class="g rv" style="flex-direction:column"><b>Интеграции и AI</b><span>Оплаты, CRM, мессенджеры, LLM</span></div>
+      <div class="g rv" style="flex-direction:column"><b>QA</b><span>Тест-кейсы, автотесты, проверка перед релизом</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="case rv" style="grid-template-columns:1fr;text-align:center">
+      <div>
+        <h3>Хотите такой же результат для своего бизнеса?</h3>
+        <p>Расскажите о задаче, и мы предложим решение, сроки и цену. Консультация бесплатная.</p>
+        <div class="cta" style="justify-content:center"><a href="index.html#lead" class="btn btn-main">Оставить заявку</a><a href="index.html#solutions" class="btn btn-ghost">Все решения</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 NK Studio · Разработка IT-систем для бизнеса</span>
+    <span><a href="index.html">Главная</a> · <a href="index.html#solutions">Решения</a> · <a href="index.html#lead">Заявка</a></span>
+  </div>
+</footer>
+
+<div id="lb"><img alt=""></div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>

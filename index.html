@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NK Studio — разработка CRM, ERP, сайтов, приложений и интеграций</title>
+<meta name="description" content="Разрабатываем IT-системы для бизнеса под ключ: CRM, ERP, сайты, интернет-магазины, мобильные и веб-приложения, AI-ассистенты, Telegram-боты и интеграции с Kaspi, 1С, amoCRM, Bitrix24, WhatsApp.">
+<meta property="og:title" content="NK Studio — IT-системы для бизнеса под ключ">
+<meta property="og:description" content="CRM, ERP, сайты, приложения, AI и интеграции. От идеи до запуска и поддержки.">
+<meta property="og:image" content="img/gaming-desktop.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%2305080f'%3ENK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-crm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 014.5 5"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 01-11.8 7L3 21l2-6.2A8 8 0 1121 12z"/></symbol>
+  <symbol id="i-page" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 002 1.6h8.6a2 2 0 002-1.6L22 7H6"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3c0 2 1.5 3 3 3s3-1 3-3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18a5 5 0 01-.6-10A6 6 0 0118 9a4.5 4.5 0 01-.5 9z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 4L2 11l7 2.5L11.5 21z"/><path d="M9 13.5L21 4"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M4 12h16"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 4v5h-5"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-2.5z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l5 5L20 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0012 2z"/></symbol>
+</svg>
+
+<nav class="top">
+  <div class="wrap">
+    <a href="index.html" class="logo"><i>NK</i>NK Studio</a>
+    <div class="links">
+      <a href="#solutions">Решения</a>
+      <a href="#industries">Отрасли</a>
+      <a href="#integrations">Интеграции</a>
+      <a href="#how">Как работаем</a>
+      <a href="portfolio.html">Портфолио</a>
+    </div>
+    <a href="#lead" class="btn btn-main btn-sm nav-cta">Оставить заявку</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="mnav">
+    <a href="#solutions">Решения</a><a href="#industries">Отрасли</a><a href="#integrations">Интеграции</a><a href="#how">Как работаем</a><a href="portfolio.html">Портфолио</a><a href="#lead">Оставить заявку</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="grid-bg"></div>
+  <div class="orb" style="width:560px;height:560px;background:#fdba74;top:-200px;right:-160px;animation:float 14s ease-in-out infinite"></div>
+  <div class="orb" style="width:460px;height:460px;background:#f9a8d4;top:160px;left:-220px;animation:float 18s ease-in-out infinite reverse"></div>
+  <div class="wrap">
+    <div class="badge rv"><span class="dot"></span>Принимаем новые проекты · Казахстан, СНГ, удалённо</div>
+    <h1 class="rv">Разработаем<br><span class="rotator grad"><b data-words='["CRM-систему","ERP-систему","интернет-магазин","мобильное приложение","AI-ассистента","Telegram-бота","онлайн-запись","маркетплейс","любую систему"]'>CRM-систему</b></span><br>для вашего бизнеса</h1>
+    <p class="lead rv">Сайты, CRM, ERP, приложения, AI и интеграции любой сложности, под ключ. Берём задачу целиком: анализ, дизайн, разработка, тестирование, запуск и поддержка.</p>
+    <div class="cta rv">
+      <a href="#lead" class="btn btn-main">Обсудить проект <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      <a href="portfolio.html" class="btn btn-ghost">Смотреть портфолио</a>
+    </div>
+    <div class="trust rv">
+      <span><svg><use href="#i-check"/></svg>Бесплатная оценка задачи</span>
+      <span><svg><use href="#i-check"/></svg>Договор и поэтапная оплата</span>
+      <span><svg><use href="#i-check"/></svg>Исходный код принадлежит вам</span>
+      <span><svg><use href="#i-check"/></svg>Поддержка после запуска</span>
+    </div>
+
+    <div class="hero-ui rv">
+      <div class="shot"><img src="img/gaming-desktop.jpg" alt="Пример нашей работы: система бронирования компьютерного клуба с 3D-залом"></div>
+      <div class="fcard" style="left:0;top:40px"><div class="ico gr"><svg><use href="#i-zap"/></svg></div><div><b>Новая заявка из Instagram</b><span>автоматически → в CRM</span></div></div>
+      <div class="fcard hide-m" style="right:0;top:110px;animation-delay:-2s"><div class="ico a"><svg><use href="#i-card"/></svg></div><div><b>Оплата Kaspi получена</b><span>бронь подтверждена</span></div></div>
+      <div class="fcard hide-m" style="left:30px;bottom:30px;animation-delay:-4s"><div class="ico v"><svg><use href="#i-ai"/></svg></div><div><b>AI ответил клиенту</b><span>в 02:14 ночи, по базе знаний</span></div></div>
+      <div class="fcard hide-m" style="right:40px;bottom:10px;animation-delay:-1s"><div class="ico"><svg><use href="#i-chart"/></svg></div><div><b>Отчёт за день готов</b><span>отправлен владельцу в Telegram</span></div></div>
+    </div>
+  </div>
+</header>
+
+<!-- BAND -->
+<div class="band">
+  <div class="marquee"><div class="track">
+    <span>CRM</span><span>ERP</span><span>Складской учёт</span><span>Интернет-магазины</span><span>Лендинги</span><span>Маркетплейсы</span><span>Онлайн-запись</span><span>Мобильные приложения</span><span>Личные кабинеты</span><span>AI-ассистенты</span><span>Telegram-боты</span><span>Дашборды</span><span>LMS</span><span>SaaS</span>
+    <span>CRM</span><span>ERP</span><span>Складской учёт</span><span>Интернет-магазины</span><span>Лендинги</span><span>Маркетплейсы</span><span>Онлайн-запись</span><span>Мобильные приложения</span><span>Личные кабинеты</span><span>AI-ассистенты</span><span>Telegram-боты</span><span>Дашборды</span><span>LMS</span><span>SaaS</span>
+  </div></div>
+  <div class="marquee"><div class="track rev">
+    <span>Kaspi</span><span>1С</span><span>amoCRM</span><span>Bitrix24</span><span>WhatsApp Business</span><span>Telegram</span><span>Instagram</span><span>TikTok Ads</span><span>Google Sheets</span><span>Freedom Pay</span><span>Halyk</span><span>IP-телефония</span><span>OpenAI · Claude · Gemini</span><span>Webhooks · REST API</span>
+    <span>Kaspi</span><span>1С</span><span>amoCRM</span><span>Bitrix24</span><span>WhatsApp Business</span><span>Telegram</span><span>Instagram</span><span>TikTok Ads</span><span>Google Sheets</span><span>Freedom Pay</span><span>Halyk</span><span>IP-телефония</span><span>OpenAI · Claude · Gemini</span><span>Webhooks · REST API</span>
+  </div></div>
+</div>
+
+<!-- PAINS -->
+<section id="pains">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="kicker">Знакомо?</div>
+      <h2>Бизнес теряет деньги на&nbsp;ручной работе</h2>
+      <p class="sub">Мы находим, где у вас утекают заявки, время и деньги, и закрываем это системой.</p>
+    </div>
+    <div class="pains">
+      <div class="pain rv"><div class="q">Заявки теряются в WhatsApp, Instagram и звонках</div><div class="a">Все обращения автоматически попадают в одну CRM, у каждого клиента есть ответственный и история</div></div>
+      <div class="pain rv"><div class="q">Учёт ведётся в Excel и тетрадках</div><div class="a">Склад, заказы и финансы в одной ERP-системе, остатки и прибыль видны в реальном времени</div></div>
+      <div class="pain rv"><div class="q">Администратор целый день отвечает на одни и те же вопросы</div><div class="a">AI-ассистент отвечает клиентам 24/7 по вашей базе знаний и передаёт сложные случаи людям</div></div>
+      <div class="pain rv"><div class="q">Клиенты не могут записаться или купить ночью</div><div class="a">Онлайн-запись, бронирование и оплата на сайте работают круглосуточно без участия сотрудников</div></div>
+      <div class="pain rv"><div class="q">Непонятно, сколько бизнес реально зарабатывает</div><div class="a">Дашборд для владельца: выручка, конверсия, эффективность менеджеров и рекламы на одном экране</div></div>
+      <div class="pain rv"><div class="q">Программы не связаны между собой</div><div class="a">Интегрируем сайт, CRM, 1С, Kaspi, мессенджеры и рекламу, чтобы данные передавались сами</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTIONS CATALOG -->
+<section id="solutions" style="padding-top:30px">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="kicker">Решения</div>
+      <h2>Что мы разрабатываем</h2>
+      <p class="sub">Ниже основные направления. Если вашей задачи нет в списке, скорее всего, мы всё равно её сделаем: просто опишите её в заявке.</p>
+    </div>
+    <div class="tabs rv" role="tablist">
+      <button class="tab on" data-tab="p-sys" role="tab" aria-selected="true">Системы для бизнеса</button>
+      <button class="tab" data-tab="p-web" role="tab" aria-selected="false">Сайты и магазины</button>
+      <button class="tab" data-tab="p-app" role="tab" aria-selected="false">Приложения</button>
+      <button class="tab" data-tab="p-ai" role="tab" aria-selected="false">AI и автоматизация</button>
+      <button class="tab" data-tab="p-more" role="tab" aria-selected="false">Поддержка и аудит</button>
+    </div>
+
+    <div class="panel on" id="p-sys">
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-crm"/></svg></div><span class="tag">Продажи</span></div><h3>CRM-система</h3><p>Воронки продаж, карточки клиентов, задачи, звонки и переписка в одном окне. Лиды из рекламы и мессенджеров попадают автоматически.</p><div class="chips"><span>Воронки</span><span>Роли и права</span><span>Телефония</span><span>Аналитика</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="CRM">Обсудить CRM</a></div>
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-layers"/></svg></div><span class="tag">Управление</span></div><h3>ERP-система</h3><p>Единая система для склада, закупок, производства, финансов и персонала. Вместо десятка разрозненных таблиц.</p><div class="chips"><span>Склад</span><span>Закупки</span><span>Финансы</span><span>Производство</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="ERP">Обсудить ERP</a></div>
+      <div class="sol"><div class="top"><div class="ico a"><svg><use href="#i-box"/></svg></div><span class="tag">Логистика</span></div><h3>Складской учёт (WMS)</h3><p>Приход, расход, перемещения, инвентаризация, штрихкоды и остатки по точкам в реальном времени.</p><div class="chips"><span>Штрихкоды</span><span>Остатки</span><span>Филиалы</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="ERP">Обсудить учёт</a></div>
+      <div class="sol"><div class="top"><div class="ico gr"><svg><use href="#i-cal"/></svg></div><span class="tag">Сервис</span></div><h3>Онлайн-запись и бронирование</h3><p>Для клубов, салонов, клиник, ресторанов и отелей: выбор времени, мастера или места, предоплата, напоминания.</p><div class="chips"><span>Предоплата</span><span>Напоминания</span><span>Схема зала</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Онлайн-запись">Обсудить запись</a></div>
+      <div class="sol"><div class="top"><div class="ico p"><svg><use href="#i-users"/></svg></div><span class="tag">Персонал</span></div><h3>HR-система</h3><p>Сотрудники, графики смен, учёт рабочего времени, KPI, расчёт зарплаты и бонусов, онбординг.</p><div class="chips"><span>Смены</span><span>KPI</span><span>Зарплата</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="ERP">Обсудить HR</a></div>
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-chart"/></svg></div><span class="tag">Аналитика</span></div><h3>Дашборды для владельца</h3><p>Выручка, прибыль, конверсия, загрузка, эффективность рекламы и менеджеров. Данные из всех ваших систем.</p><div class="chips"><span>BI</span><span>Отчёты в Telegram</span><span>Графики</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Дашборд">Обсудить дашборд</a></div>
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-cap"/></svg></div><span class="tag">Обучение</span></div><h3>LMS / онлайн-школа</h3><p>Курсы, уроки, тесты, домашние задания, прогресс учеников, сертификаты и оплата доступа.</p><div class="chips"><span>Курсы</span><span>Тесты</span><span>Подписки</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Веб-приложение">Обсудить LMS</a></div>
+      <div class="sol"><div class="top"><div class="ico a"><svg><use href="#i-doc"/></svg></div><span class="tag">Документы</span></div><h3>Документооборот</h3><p>Договоры, счета и акты по шаблонам, согласования, электронные подписи, архив с поиском.</p><div class="chips"><span>Шаблоны</span><span>Согласования</span><span>Архив</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="ERP">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico gr"><svg><use href="#i-help"/></svg></div><span class="tag">Поддержка</span></div><h3>Helpdesk и тикет-система</h3><p>Обращения клиентов из всех каналов, SLA, распределение по сотрудникам, база ответов.</p><div class="chips"><span>Тикеты</span><span>SLA</span><span>Omnichannel</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="CRM">Обсудить</a></div>
+    </div>
+
+    <div class="panel" id="p-web">
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-page"/></svg></div><span class="tag">Реклама</span></div><h3>Лендинг</h3><p>Продающая страница под рекламу: быстрая загрузка, формы заявок, аналитика и пиксели, A/B-тесты.</p><div class="chips"><span>Конверсия</span><span>Пиксели</span><span>Быстро</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Сайт">Обсудить лендинг</a></div>
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-globe"/></svg></div><span class="tag">Имидж</span></div><h3>Корпоративный сайт</h3><p>Сайт компании с каталогом услуг, кейсами, блогом и удобной админкой, чтобы обновлять всё самим.</p><div class="chips"><span>SEO</span><span>Мультиязычность</span><span>Админка</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Сайт">Обсудить сайт</a></div>
+      <div class="sol"><div class="top"><div class="ico a"><svg><use href="#i-cart"/></svg></div><span class="tag">Продажи</span></div><h3>Интернет-магазин</h3><p>Каталог, фильтры, корзина, оплата Kaspi и картой через защищённую страницу банка, доставка, синхронизация с 1С и складом.</p><div class="chips"><span>Kaspi</span><span>1С</span><span>Доставка</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Интернет-магазин">Обсудить магазин</a></div>
+      <div class="sol"><div class="top"><div class="ico p"><svg><use href="#i-store"/></svg></div><span class="tag">Платформа</span></div><h3>Маркетплейс</h3><p>Площадка для продавцов и покупателей: кабинеты, модерация, комиссии, выплаты, отзывы и рейтинги.</p><div class="chips"><span>Мультивендор</span><span>Комиссии</span><span>Отзывы</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Интернет-магазин">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico gr"><svg><use href="#i-grid"/></svg></div><span class="tag">Каталог</span></div><h3>Сайт-каталог и агрегатор</h3><p>Каталоги недвижимости, авто, услуг, вакансий с поиском, фильтрами, картой и личными кабинетами.</p><div class="chips"><span>Поиск</span><span>Карта</span><span>Фильтры</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Сайт">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-cloud"/></svg></div><span class="tag">Стартап</span></div><h3>SaaS-сервис</h3><p>Онлайн-сервис по подписке: регистрация, тарифы, оплата, кабинеты компаний и сотрудников.</p><div class="chips"><span>Подписки</span><span>Мультиаккаунт</span><span>API</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Веб-приложение">Обсудить SaaS</a></div>
+    </div>
+
+    <div class="panel" id="p-app">
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-phone"/></svg></div><span class="tag">iOS · Android</span></div><h3>Мобильное приложение</h3><p>Приложение для клиентов или сотрудников: заказы, запись, бонусы, push-уведомления, оплата.</p><div class="chips"><span>Push</span><span>Бонусы</span><span>Оплата</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Мобильное приложение">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-user"/></svg></div><span class="tag">Клиенты</span></div><h3>Личный кабинет</h3><p>Кабинет клиента или партнёра: заказы, документы, счета, статусы, история и чат с менеджером.</p><div class="chips"><span>Документы</span><span>Статусы</span><span>Чат</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Веб-приложение">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico a"><svg><use href="#i-grid"/></svg></div><span class="tag">Команда</span></div><h3>Админ-панель</h3><p>Удобная панель управления для сотрудников: заказы, контент, пользователи, роли, журнал действий.</p><div class="chips"><span>Роли</span><span>Журнал</span><span>Фильтры</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Веб-приложение">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico gr"><svg><use href="#i-send"/></svg></div><span class="tag">Telegram</span></div><h3>Telegram Mini App</h3><p>Магазин, запись или программа лояльности прямо внутри Telegram, без установки приложения.</p><div class="chips"><span>Без установки</span><span>Оплата</span><span>Бот</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Telegram-бот">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico p"><svg><use href="#i-eye"/></svg></div><span class="tag">Wow-эффект</span></div><h3>3D и интерактив</h3><p>3D-схемы залов и помещений, конфигураторы товаров, интерактивные презентации и карты.</p><div class="chips"><span>Three.js</span><span>3D-зал</span><span>Конфигуратор</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Веб-приложение">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-cloud"/></svg></div><span class="tag">PWA</span></div><h3>PWA-приложение</h3><p>Веб-приложение, которое ставится на телефон как обычное. Дешевле нативного, работает на iOS и Android.</p><div class="chips"><span>iOS + Android</span><span>Офлайн</span><span>Дёшево</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Мобильное приложение">Обсудить</a></div>
+    </div>
+
+    <div class="panel" id="p-ai">
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-ai"/></svg></div><span class="tag">AI</span></div><h3>AI-ассистент по базе знаний</h3><p>Чат-бот, который отвечает клиентам или сотрудникам строго по вашим документам и показывает источник ответа.</p><div class="chips"><span>RAG</span><span>24/7</span><span>RU · KZ · EN</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="AI">Обсудить AI</a></div>
+      <div class="sol"><div class="top"><div class="ico gr"><svg><use href="#i-help"/></svg></div><span class="tag">AI</span></div><h3>AI-продавец в мессенджерах</h3><p>Отвечает в WhatsApp, Instagram и Telegram, консультирует, собирает заявку и передаёт её в CRM.</p><div class="chips"><span>WhatsApp</span><span>Instagram</span><span>CRM</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="AI">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico a"><svg><use href="#i-scan"/></svg></div><span class="tag">AI</span></div><h3>Распознавание документов</h3><p>Счета, накладные, чеки и анкеты автоматически превращаются в данные в вашей системе.</p><div class="chips"><span>OCR</span><span>Накладные</span><span>Автоввод</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="AI">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico p"><svg><use href="#i-mic"/></svg></div><span class="tag">AI</span></div><h3>Анализ звонков</h3><p>Расшифровка разговоров менеджеров, проверка по скрипту, оценка качества и подсказки по продажам.</p><div class="chips"><span>Транскрипция</span><span>Скрипты</span><span>Контроль</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="AI">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-send"/></svg></div><span class="tag">Боты</span></div><h3>Telegram и WhatsApp-боты</h3><p>Приём заказов, запись, уведомления, рассылки, внутренние боты для сотрудников и отчёты владельцу.</p><div class="chips"><span>Заказы</span><span>Рассылки</span><span>Отчёты</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Telegram-бот">Обсудить бота</a></div>
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-zap"/></svg></div><span class="tag">Процессы</span></div><h3>Автоматизация рутины</h3><p>Отчёты, выгрузки, сверки, парсинг сайтов и синхронизация данных выполняются сами по расписанию.</p><div class="chips"><span>Парсинг</span><span>Отчёты</span><span>Cron</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Интеграции">Обсудить</a></div>
+    </div>
+
+    <div class="panel" id="p-more">
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-tool"/></svg></div><span class="tag">Сервис</span></div><h3>Доработка существующего проекта</h3><p>Возьмём ваш сайт или систему, разберёмся в коде, исправим ошибки и добавим нужные функции.</p><div class="chips"><span>Рефакторинг</span><span>Новые функции</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Доработка">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico v"><svg><use href="#i-eye"/></svg></div><span class="tag">Дизайн</span></div><h3>UX/UI-дизайн</h3><p>Прототипы и макеты в Figma, редизайн интерфейсов, дизайн-системы. Можно только дизайн, без разработки.</p><div class="chips"><span>Figma</span><span>Прототипы</span><span>Редизайн</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Дизайн">Обсудить дизайн</a></div>
+      <div class="sol"><div class="top"><div class="ico gr"><svg><use href="#i-shield"/></svg></div><span class="tag">QA</span></div><h3>Тестирование</h3><p>Ручное и автоматическое тестирование, тест-кейсы, отчёты о багах, проверка перед релизом.</p><div class="chips"><span>Автотесты</span><span>Тест-кейсы</span><span>Playwright</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Доработка">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico a"><svg><use href="#i-zap"/></svg></div><span class="tag">Скорость</span></div><h3>Ускорение и SEO</h3><p>Сайт грузится медленно или не виден в Google? Оптимизируем скорость и техническое SEO.</p><div class="chips"><span>PageSpeed</span><span>SEO</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Доработка">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico p"><svg><use href="#i-cloud"/></svg></div><span class="tag">DevOps</span></div><h3>Серверы и деплой</h3><p>Перенос на надёжный хостинг, домен, SSL, резервные копии, мониторинг и автоматические обновления.</p><div class="chips"><span>Docker</span><span>Бэкапы</span><span>SSL</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Доработка">Обсудить</a></div>
+      <div class="sol"><div class="top"><div class="ico"><svg><use href="#i-refresh"/></svg></div><span class="tag">Абонемент</span></div><h3>Техническая поддержка</h3><p>Ежемесячное сопровождение: мониторинг, исправления, мелкие доработки и консультации.</p><div class="chips"><span>Ежемесячно</span><span>Быстрая реакция</span></div><a href="#lead" class="btn btn-ghost btn-sm" data-want="Поддержка">Обсудить</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries" style="padding-top:30px">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="kicker">Отрасли</div>
+      <h2>Решения под вашу сферу</h2>
+      <p class="sub">Не продаём «коробку». Изучаем, как работает ваш бизнес, и делаем систему под него.</p>
+    </div>
+    <div class="inds">
+      <div class="ind rv"><div class="e">🛍️</div><b>Розница и e-commerce</b><span>Магазин, склад, Kaspi, 1С, лояльность</span></div>
+      <div class="ind rv"><div class="e">🍽️</div><b>Рестораны и кафе</b><span>Меню по QR, доставка, бронь столов</span></div>
+      <div class="ind rv"><div class="e">🎮</div><b>Клубы и развлечения</b><span>Бронирование, схема зала, оплата</span></div>
+      <div class="ind rv"><div class="e">💇</div><b>Салоны и бьюти</b><span>Онлайн-запись, мастера, напоминания</span></div>
+      <div class="ind rv"><div class="e">🏥</div><b>Клиники</b><span>Запись, карта пациента, кабинеты врачей</span></div>
+      <div class="ind rv"><div class="e">🎓</div><b>Образование</b><span>LMS, расписание, AI-ассистент</span></div>
+      <div class="ind rv"><div class="e">🏋️</div><b>Фитнес и спорт</b><span>Абонементы, расписание, приложение</span></div>
+      <div class="ind rv"><div class="e">🏢</div><b>Недвижимость</b><span>Каталог объектов, CRM агентов</span></div>
+      <div class="ind rv"><div class="e">🚚</div><b>Логистика</b><span>Заказы, курьеры, трекинг, склад</span></div>
+      <div class="ind rv"><div class="e">🏭</div><b>Производство</b><span>ERP, заказы, сырьё, себестоимость</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- INTEGRATIONS -->
+<section id="integrations" style="padding-top:30px">
+  <div class="wrap ints">
+    <div class="rv">
+      <div class="kicker">Интеграции</div>
+      <h2>Связываем всё, чем вы&nbsp;уже пользуетесь</h2>
+      <p class="sub" style="margin-bottom:30px">Данные передаются сами: заявка с сайта попадает в CRM, оплата отражается в учёте, сотрудник получает уведомление в Telegram. Через готовые API, webhooks или собственные коннекторы.</p>
+      <div class="intlist">
+        <div class="intg"><b>Оплата</b><span>Kaspi Pay, Freedom Pay, Halyk, CloudPayments, Stripe. Карты вводятся на защищённой странице банка, к нам приходит только webhook об оплате</span></div>
+        <div class="intg"><b>CRM и учёт</b><span>amoCRM, Bitrix24, 1С, МойСклад, Google Sheets</span></div>
+        <div class="intg"><b>Мессенджеры</b><span>WhatsApp Business API, Telegram, Instagram Direct</span></div>
+        <div class="intg"><b>Реклама и лиды</b><span>Meta Lead Ads, TikTok Ads, Google Ads, аналитика</span></div>
+        <div class="intg"><b>Связь</b><span>IP-телефония, запись звонков, SMS и email-рассылки</span></div>
+        <div class="intg"><b>AI и данные</b><span>OpenAI, Claude, Gemini, webhooks, REST и GraphQL API</span></div>
+      </div>
+    </div>
+    <div class="hub rv" aria-hidden="true">
+      <div class="ring"></div><div class="ring r2"></div>
+      <div class="core">Ваша<br>система</div>
+      <div class="node" style="left:50%;top:2%">Kaspi</div>
+      <div class="node" style="left:88%;top:18%">1С</div>
+      <div class="node" style="left:99%;top:50%">amoCRM</div>
+      <div class="node" style="left:86%;top:84%">WhatsApp</div>
+      <div class="node" style="left:50%;top:98%">Telegram</div>
+      <div class="node" style="left:13%;top:84%">Instagram</div>
+      <div class="node" style="left:2%;top:50%">Bitrix24</div>
+      <div class="node" style="left:13%;top:18%">AI</div>
+      <div class="node" style="left:70%;top:34%;font-size:12px">Сайт</div>
+      <div class="node" style="left:30%;top:66%;font-size:12px">Телефония</div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE -->
+<section style="padding-top:30px">
+  <div class="wrap">
+    <div class="case rv">
+      <div class="shot zoom"><img src="img/gaming-desktop.jpg" alt="SpaceFlow Gaming"></div>
+      <div>
+        <span class="tagpill live"><span class="dot"></span>Кейс · работает в продакшене</span>
+        <h3>Онлайн-бронирование для компьютерного клуба на 39 ПК</h3>
+        <p>3D-модель клуба, бронь без регистрации, оплата Kaspi и картой, интеграция с системой управления клубом GIZMO, уведомления в Telegram и панель для сотрудников.</p>
+        <div class="cta">
+          <a href="https://booking.liveassist.tech" target="_blank" rel="noopener" class="btn btn-main">Открыть сайт ↗</a>
+          <a href="portfolio.html" class="btn btn-ghost">Все проекты</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how" style="padding-top:30px">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="kicker">Как работаем</div>
+      <h2>Прозрачно на каждом этапе</h2>
+      <p class="sub">Вы видите прогресс, а не ждёте месяцами результата «вслепую».</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h4>Заявка и созвон</h4><p>Разбираемся в задаче и бизнес-процессах. Бесплатно.</p></div>
+      <div class="step rv"><h4>Оценка и ТЗ</h4><p>Фиксируем функции, сроки и цену в договоре.</p></div>
+      <div class="step rv"><h4>Дизайн</h4><p>Прототип и макеты: вы видите продукт до разработки.</p></div>
+      <div class="step rv"><h4>Разработка</h4><p>Короткие этапы с демонстрацией и оплатой по факту.</p></div>
+      <div class="step rv"><h4>Запуск</h4><p>Тестирование, перенос данных, обучение команды, поддержка.</p></div>
+    </div>
+    <div class="guar">
+      <div class="g rv"><div class="ico gr"><svg><use href="#i-shield"/></svg></div><div><b>Работаем по договору</b><span>Сроки и объём зафиксированы</span></div></div>
+      <div class="g rv"><div class="ico"><svg><use href="#i-code"/></svg></div><div><b>Код ваш</b><span>Исходники и доступы передаём вам</span></div></div>
+      <div class="g rv"><div class="ico v"><svg><use href="#i-card"/></svg></div><div><b>Оплата по этапам</b><span>Платите за готовый результат</span></div></div>
+      <div class="g rv"><div class="ico a"><svg><use href="#i-refresh"/></svg></div><div><b>Гарантия и поддержка</b><span>Исправляем ошибки после запуска</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMATS -->
+<section style="padding-top:30px">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="kicker">Форматы</div>
+      <h2>С чего можно начать</h2>
+      <p class="sub">Стоимость зависит от задачи. Назовём точную цену после короткого созвона.</p>
+    </div>
+    <div class="formats">
+      <div class="fmt rv"><h3>Быстрый старт</h3><div class="when">Нужно быстро выйти в онлайн</div><ul><li>Лендинг или сайт-визитка</li><li>Telegram-бот для заявок</li><li>Простая интеграция или доработка</li><li>Запуск за 1–2 недели</li></ul><a href="#lead" class="btn btn-ghost">Обсудить</a></div>
+      <div class="fmt hl rv"><h3>Система под ключ</h3><div class="when">Автоматизировать бизнес целиком</div><ul><li>CRM, ERP, онлайн-запись или магазин</li><li>Дизайн, разработка, интеграции</li><li>Перенос данных и обучение команды</li><li>Поэтапная оплата</li></ul><a href="#lead" class="btn btn-main">Обсудить проект</a></div>
+      <div class="fmt rv"><h3>Поддержка и развитие</h3><div class="when">Уже есть сайт или система</div><ul><li>Исправление ошибок и ускорение</li><li>Новые функции и интеграции</li><li>Мониторинг и резервные копии</li><li>Ежемесячный абонемент</li></ul><a href="#lead" class="btn btn-ghost">Обсудить</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:30px">
+  <div class="wrap">
+    <div class="head center rv"><div class="kicker">Вопросы</div><h2>Частые вопросы</h2></div>
+    <div class="faq">
+      <details class="rv"><summary>Сколько стоит разработка?</summary><p>Зависит от объёма: лендинг и CRM для отдела продаж стоят по-разному. После созвона мы разбиваем проект на этапы и называем фиксированную цену каждого. Вы платите поэтапно, за готовый результат.</p></details>
+      <details class="rv"><summary>Сколько времени занимает проект?</summary><p>От 1 недели до 2 месяцев, в зависимости от объёма. Лендинг или бот делаем за 1–2 недели, CRM, ERP или онлайн-запись — до 2 месяцев. Первую рабочую версию вы увидите уже в первые недели.</p></details>
+      <details class="rv"><summary>Почему не готовая CRM вроде amoCRM или Bitrix24?</summary><p>Готовые системы хороши для старта, но за них платят каждый месяц за каждого сотрудника, и они не всегда подходят под ваши процессы. Своя система делается под вас и не требует абонентской платы. Если готовое решение вам подходит, мы так и скажем и поможем его настроить и интегрировать.</p></details>
+      <details class="rv"><summary>Кому принадлежит код и система?</summary><p>Вам. После оплаты мы передаём исходный код, доступы к серверу, домену и всем сервисам.</p></details>
+      <details class="rv"><summary>Что, если у меня нет технического задания?</summary><p>Это нормально. Опишите задачу своими словами, а ТЗ мы составим вместе по итогам созвона.</p></details>
+      <details class="rv"><summary>Работаете ли вы с другими городами и странами?</summary><p>Да. Работаем удалённо по Казахстану и СНГ: созвоны, демонстрации и вся коммуникация онлайн.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD -->
+<section id="lead" style="padding-top:30px">
+  <div class="wrap">
+    <div class="lead-box rv">
+      <div>
+        <div class="kicker">Заявка</div>
+        <h2>Расскажите о задаче, <span class="grad">мы предложим решение</span></h2>
+        <p class="sub" style="font-size:16.5px">Ответим, как это можно сделать, сколько времени и денег займёт. Консультация бесплатная и ни к чему не обязывает.</p>
+        <div class="contacts">
+          <a data-c="telegram"><div class="ico"><svg><use href="#i-send"/></svg></div><div><small>Telegram</small><span data-v></span></div></a>
+          <a data-c="whatsapp"><div class="ico gr"><svg><use href="#i-call"/></svg></div><div><small>WhatsApp</small><span data-v></span></div></a>
+          <a data-c="email"><div class="ico v"><svg><use href="#i-mail"/></svg></div><div><small>Почта</small><span data-v></span></div></a>
+          <a data-c="github"><div class="ico a"><svg><use href="#i-gh"/></svg></div><div><small>GitHub</small><span data-v></span></div></a>
+        </div>
+      </div>
+      <form class="lead" novalidate>
+        <div class="row2">
+          <label class="f">Имя<input name="name" required autocomplete="name" placeholder="Как к вам обращаться"></label>
+          <label class="f">Телефон или Telegram<input name="contact" required placeholder="+7 ... или @ник"></label>
+        </div>
+        <label class="f">Компания и сфера<input name="biz" placeholder="Например: сеть салонов красоты, Алматы"></label>
+        <div class="f" style="display:grid;gap:8px"><span style="font-size:13.5px;color:var(--muted);font-weight:600">Что нужно</span>
+          <div class="pick">
+            <label><input type="checkbox" name="need" value="CRM"><span>CRM</span></label>
+            <label><input type="checkbox" name="need" value="ERP"><span>ERP / учёт</span></label>
+            <label><input type="checkbox" name="need" value="Сайт"><span>Сайт / лендинг</span></label>
+            <label><input type="checkbox" name="need" value="Интернет-магазин"><span>Магазин</span></label>
+            <label><input type="checkbox" name="need" value="Онлайн-запись"><span>Онлайн-запись</span></label>
+            <label><input type="checkbox" name="need" value="Мобильное приложение"><span>Приложение</span></label>
+            <label><input type="checkbox" name="need" value="Веб-приложение"><span>Веб-сервис</span></label>
+            <label><input type="checkbox" name="need" value="AI"><span>AI</span></label>
+            <label><input type="checkbox" name="need" value="Telegram-бот"><span>Бот</span></label>
+            <label><input type="checkbox" name="need" value="Интеграции"><span>Интеграции</span></label>
+            <label><input type="checkbox" name="need" value="Дашборд"><span>Дашборд</span></label>
+            <label><input type="checkbox" name="need" value="Дизайн"><span>Дизайн</span></label>
+            <label><input type="checkbox" name="need" value="Доработка"><span>Доработка</span></label>
+            <label><input type="checkbox" name="need" value="Поддержка"><span>Поддержка</span></label>
+          </div>
+        </div>
+        <div class="row2">
+          <label class="f">Бюджет<select name="budget"><option>Пока не знаю</option><option>до 300 000 ₸</option><option>300 000 – 1 000 000 ₸</option><option>1 000 000 – 3 000 000 ₸</option><option>более 3 000 000 ₸</option></select></label>
+          <label class="f">Когда начать<select name="when"><option>Как можно скорее</option><option>В этом месяце</option><option>В ближайшие 3 месяца</option><option>Пока изучаю варианты</option></select></label>
+        </div>
+        <label class="f">Опишите задачу<textarea name="task" placeholder="Что сейчас не так и что хотите получить. Можно своими словами."></textarea></label>
+        <div class="sendrow">
+          <button class="btn btn-main" type="submit">Отправить заявку <svg width="18" height="18"><use href="#i-arrow"/></svg></button>
+          <button class="btn btn-ghost" type="button" data-send-tg hidden>Отправить в Telegram</button>
+          <button class="btn btn-ghost" type="button" data-send-wa hidden>Отправить в WhatsApp</button>
+        </div>
+        <div class="formnote">Нажимая «Отправить», вы откроете письмо с уже заполненной заявкой. Данные никуда не сохраняются без вас.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 NK Studio · Разработка IT-систем для бизнеса</span>
+    <span><a href="portfolio.html">Портфолио</a> · <a href="#solutions">Решения</a> · <a href="#lead">Заявка</a></span>
+  </div>
+</footer>
+
+<div id="lb"><img alt=""></div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
