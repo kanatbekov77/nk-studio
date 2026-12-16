@@ -253,3 +253,13 @@ footer a:hover{color:var(--red)}
   .hub .node{font-size:11.5px;padding:6px 9px}
   .shot{border-width:4px}
 }
+
+/* мобильная навигация: быстрый переход между главной и портфолио */
+.mlink{display:none}
+.back{display:inline-flex;align-items:center;gap:6px;margin-bottom:22px;padding:9px 15px;border-radius:11px;background:rgba(255,255,255,.75);border:1px solid #fff;font-weight:650;font-size:14.5px;box-shadow:0 6px 20px -8px rgba(159,18,57,.22);transition:.2s}
+.back:hover{background:#fff;transform:translateX(-2px)}
+@media (max-width:1040px){
+  nav.top .wrap{gap:10px}
+  .logo{margin-right:auto}
+  .mlink{display:inline-flex;align-items:center;height:42px;padding:0 14px;border-radius:10px;background:linear-gradient(135deg,#f97316,#e11d48);color:#fff;font-weight:700;font-size:14px;box-shadow:0 6px 18px rgba(244,63,94,.3)}
+}
