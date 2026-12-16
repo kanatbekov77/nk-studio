@@ -256,7 +256,7 @@ footer a:hover{color:var(--red)}
 
 /* мобильная навигация: быстрый переход между главной и портфолио */
 .mlink{display:none}
-.back{display:inline-flex;align-items:center;gap:6px;margin-bottom:22px;padding:9px 15px;border-radius:11px;background:rgba(255,255,255,.75);border:1px solid #fff;font-weight:650;font-size:14.5px;box-shadow:0 6px 20px -8px rgba(159,18,57,.22);transition:.2s}
+.back{display:flex;width:fit-content;align-items:center;gap:6px;margin-bottom:22px;padding:9px 15px;border-radius:11px;background:rgba(255,255,255,.75);border:1px solid #fff;font-weight:650;font-size:14.5px;box-shadow:0 6px 20px -8px rgba(159,18,57,.22);transition:.2s}
 .back:hover{background:#fff;transform:translateX(-2px)}
 @media (max-width:1040px){
   nav.top .wrap{gap:10px}
